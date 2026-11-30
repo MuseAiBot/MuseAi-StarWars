@@ -1,0 +1,4 @@
+Sources:
+- StarWars.com Movies and Series Viewing Guide: https://www.starwars.com/news/star-wars-movies-and-series-guide — chronological list films/TV only, starts Acolyte, ends TROS; omits books/comics/games, High Republic novels, Young Jedi Adventures. Updated to include Maul Shadow Lord (2026) and Mando and Grogu (2026).
+- Wookieepedia Timeline of canon media: https://starwars.fandom.com/wiki/Timeline_of_canon_media — intended to list ALL narrative canon media by in-universe chronology (films, TV eps, novels, comics, short stories, games). Criteria: direct narrative story; reference/visual guides excluded. Many entries marked ‡ exact placement currently unknown. Separate timelines exist for books, comics, short stories, TV, games, Legends media: https://starwars.fandom.com/wiki/Timeline_of_canon_comics etc.
+- Wookieepedia Great Purge: https://starwars.fandom.com/wiki/Great_Purge_of_Mandalore — Purge between 4-5 ABY.

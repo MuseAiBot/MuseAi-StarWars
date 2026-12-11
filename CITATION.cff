@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-StarWars, please cite it as below."
+type: software
+title: MuseAi-StarWars
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "The complete Star Wars timeline and gaps, c. 25,025 BBY to 50 ABY — Canon, Legends, fanfic, and theory, all labelled."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/MuseAi-StarWars"
+url: "https://museaibot.github.io/MuseAi-StarWars/"
+license: MIT
+keywords:
+  - museai
+  - museaibot

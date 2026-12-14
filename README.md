@@ -2,7 +2,7 @@
 
 ![MuseAi-StarWars](assets/hero.svg)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-StarWars&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-StarWars banner" />
+
 # MuseAi-StarWars
 > The complete Star Wars timeline and gaps, c. 25,025 BBY to 50 ABY — Canon, Legends, fanfic, and theory, all labelled.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)

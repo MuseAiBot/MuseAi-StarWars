@@ -207,13 +207,13 @@ figure.shot img,.gap figure.shot img,.entry figure.shot img{display:block;width:
 </style>
 </head>
 <body>
-<div class="space-bg" aria-hidden="true"><div class="nebula nebula-a"></div><div class="nebula nebula-b"></div><div class="nebula nebula-c"></div><canvas id="space-canvas"></canvas></div>
+<div class="space-bg" aria-hidden="true"><canvas id="space-canvas"></canvas></div>
 <div class="wrap">
 
 <header class="hero">
   <div class="kicker">Research date · 29 Nov 2026 · Canon spine + Legends + fan bridge</div>
   <h1>Star Wars: The Complete Timeline <span>&amp; Every Gap</span></h1>
-  <img src="assets/hero.svg" alt="MuseAi-StarWars hero image" style="width:100%;border-radius:10px;margin:12px 0;">
+
   <p class="lede">Every film, series, cartoon, spinoff, novel, comic and game placed in order — from the Prime Jedi around <strong>25,025 BBY</strong> to the last released story at <strong>35 ABY</strong> — with the moments that have <strong>no visuals whatsoever</strong> highlighted in red. You were right to suspect it: pieced together, the story is mostly holes.</p>
   <div class="stats">
     <div class="stat"><b>25,060 yrs</b><span>In-universe span covered, c.25,025 BBY to 35 ABY</span></div>
@@ -233,9 +233,9 @@ figure.shot img,.gap figure.shot img,.entry figure.shot img{display:block;width:
 <h2><span class="n">00</span> Interactive timeline &mdash; drag it</h2>
 <p class="sub">Drag, swipe, scroll the wheel over the rail, zoom from 0.5&times; to 2&times;, jump by era, or use arrow keys. Click any node to open its full card. Nodes are in story order, not to true year scale &mdash; 25,000 years will not fit on one screen. The search and filters in &sect;01 filter this rail too.</p>
 <div class="railwrap">
-<div class="railbtns" id="era-jumps"></div>
+
 <div class="railbtns"><button type="button" id="rail-prev">&#8249; Back</button><button type="button" id="rail-next">Forward &#8250;</button><button type="button" id="zoom-out">&minus; Zoom</button><input type="range" id="zoom" min="0.5" max="2" step="0.1" value="1" aria-label="Timeline zoom"><button type="button" id="zoom-in">+ Zoom</button><span class="count" id="rail-count"></span></div>
-<div class="rail" id="rail" tabindex="0" aria-label="Movable timeline rail"></div>
+
 <div id="rail-detail"><p class="sub" style="margin:0">Pick a node above &mdash; its full entry, with its full uncropped image, opens here.</p></div>
 </div>
 </section>
@@ -273,8 +273,8 @@ figure.shot img,.gap figure.shot img,.entry figure.shot img{display:block;width:
     <button data-f="legends">Legends</button>
     <input id="q" type="search" placeholder="Search — try “Purge”, “Bane”, “Jakku”…" aria-label="Search timeline">
   </div>
-  <p class="count" id="count"></p>
-  <div id="tl-root"></div>
+
+
 </section>
 
 <section id="gaps">
@@ -1265,7 +1265,7 @@ ERAS.forEach(function(era){
     d.setAttribute('data-kinds',kinds.join(' '));
     d.setAttribute('data-text',(it[0]+' '+it[1]+' '+it[2]).toLowerCase());
     var badges=kinds.map(function(k){return '<span class="badge '+LABELS[k][1]+'">'+LABELS[k][0]+'</span>';}).join('');
-    d.innerHTML='<div class="date"></div><div class="title"></div><p></p><div class="badges">'+badges+'</div>';
+    d.innerHTML='<div class="badges">'+badges+'</div>';
     for(var ii=0;ii<IMG.length;ii++){
       if(it[1].indexOf(IMG[ii][0])>-1){
         var fig=document.createElement('figure');fig.className='shot';
@@ -1319,7 +1319,7 @@ document.getElementById('q').addEventListener('input',apply);
 apply();
 </script>
 
-<div id="lightbox" role="dialog" aria-label="Enlarged image"><button type="button" id="lb-close">Close \u00d7</button><img id="lb-img" alt=""><p id="lb-cap"></p></div>
+<div id="lightbox" role="dialog" aria-label="Enlarged image"><button type="button" id="lb-close">Close \u00d7</button><img id="lb-img" alt=""></div>
 <script>
 (function(){
  var lb=document.getElementById('lightbox'),li=document.getElementById('lb-img'),lc=document.getElementById('lb-cap'),last=null;
@@ -1358,7 +1358,7 @@ apply();
    sel=i;nodes.forEach(function(n,j){n.classList.toggle('active',j===i);});
    nodes[i].scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});
    var en=entries[i];detail.innerHTML='';
-   var h=document.createElement('div');h.innerHTML='<div class="date" style="font-family:IBM Plex Mono,monospace;color:#FFE81F;font-size:.8rem"></div><div class="title" style="font-family:Libre Franklin,sans-serif;font-weight:800;font-size:1.1rem"></div>';
+   var h=document.createElement('div');h.innerHTML='';
    h.querySelector('.date').textContent=(en.querySelector('.date')?en.querySelector('.date').textContent:'')+' \u00b7 '+(eraOf[i]||'');
    h.querySelector('.title').textContent=en.querySelector('.title')?en.querySelector('.title').textContent:'';
    detail.appendChild(h);

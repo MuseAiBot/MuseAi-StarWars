@@ -1,7 +1,5 @@
 <div align="center">
 
-![MuseAi-StarWars](assets/hero.svg)
-
 
 # MuseAi-StarWars
 > The complete Star Wars timeline and gaps, c. 25,025 BBY to 50 ABY — Canon, Legends, fanfic, and theory, all labelled.
